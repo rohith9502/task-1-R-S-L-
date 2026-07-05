@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Lumina — A premium responsive landing page with interactive navigation, stunning visuals, and modern design." />
+  <title>Lumina — Creative Digital Agency</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============ NAVIGATION ============ -->
+  <nav id="navbar" class="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo" id="nav-logo">
+        <span class="logo-icon">◈</span>
+        <span class="logo-text">Lumina</span>
+      </a>
+
+      <ul class="nav-menu" id="nav-menu">
+        <li class="nav-item">
+          <a href="#hero" class="nav-link active" data-section="hero">
+            <span class="link-label">Home</span>
+            <span class="link-dot"></span>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a href="#about" class="nav-link" data-section="about">
+            <span class="link-label">About</span>
+            <span class="link-dot"></span>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a href="#services" class="nav-link" data-section="services">
+            <span class="link-label">Services</span>
+            <span class="link-dot"></span>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a href="#portfolio" class="nav-link" data-section="portfolio">
+            <span class="link-label">Portfolio</span>
+            <span class="link-dot"></span>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a href="#testimonials" class="nav-link" data-section="testimonials">
+            <span class="link-label">Reviews</span>
+            <span class="link-dot"></span>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a href="#contact" class="nav-link" data-section="contact">
+            <span class="link-label">Contact</span>
+            <span class="link-dot"></span>
+          </a>
+        </li>
+      </ul>
+
+      <a href="#contact" class="nav-cta" id="nav-cta">Get Started</a>
+
+      <button class="nav-hamburger" id="nav-hamburger" aria-label="Toggle navigation menu">
+        <span class="bar bar-1"></span>
+        <span class="bar bar-2"></span>
+        <span class="bar bar-3"></span>
+      </button>
+    </div>
+    <div class="scroll-progress" id="scroll-progress"></div>
+  </nav>
+
+  <!-- ============ HERO ============ -->
+  <section id="hero" class="section section-hero">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-orb hero-orb-1"></div>
+    <div class="hero-orb hero-orb-2"></div>
+    <div class="hero-orb hero-orb-3"></div>
+
+    <div class="section-content hero-content">
+      <p class="section-tag animate-on-scroll">Creative Digital Agency</p>
+      <h1 class="animate-on-scroll">We Build <span class="gradient-text">Digital Experiences</span> That Inspire</h1>
+      <p class="section-desc animate-on-scroll">We craft stunning websites, brands, and digital products that captivate your audience and accelerate growth. Let's bring your vision to life.</p>
+      <div class="hero-actions animate-on-scroll">
+        <a href="#services" class="btn btn-primary">Our Services <span class="btn-arrow">→</span></a>
+        <a href="#portfolio" class="btn btn-outline">View Work</a>
+      </div>
+      <div class="hero-stats animate-on-scroll">
+        <div class="hero-stat">
+          <span class="stat-number" data-target="150">0</span><span class="stat-suffix">+</span>
+          <span class="stat-label">Projects Done</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="hero-stat">
+          <span class="stat-number" data-target="98">0</span><span class="stat-suffix">%</span>
+          <span class="stat-label">Happy Clients</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="hero-stat">
+          <span class="stat-number" data-target="12">0</span><span class="stat-suffix">+</span>
+          <span class="stat-label">Years Exp.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-scroll-hint">
+      <div class="mouse">
+        <div class="mouse-wheel"></div>
+      </div>
+      <span>Scroll Down</span>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section id="about" class="section section-about">
+    <div class="container">
+      <div class="section-header animate-on-scroll">
+        <p class="section-tag">01 — Who We Are</p>
+        <h2>Crafted with <span class="gradient-text">Passion</span> &amp; Precision</h2>
+        <p class="section-subtitle">We are a team of designers, developers, and strategists obsessed with building exceptional digital products.</p>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-card animate-on-scroll">
+          <div class="about-card-icon">🎯</div>
+          <h3>Mission-Driven</h3>
+          <p>Every project starts with a deep understanding of your goals, audience, and brand to deliver meaningful results.</p>
+        </div>
+        <div class="about-card animate-on-scroll">
+          <div class="about-card-icon">⚡</div>
+          <h3>Lightning Fast</h3>
+          <p>Performance-first approach ensures your digital product loads blazingly fast and ranks high on search engines.</p>
+        </div>
+        <div class="about-card animate-on-scroll">
+          <div class="about-card-icon">🛡️</div>
+          <h3>Future-Proof</h3>
+          <p>We use cutting-edge technologies and best practices so your product scales smoothly as your business grows.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SERVICES ============ -->
+  <section id="services" class="section section-services">
+    <div class="container">
+      <div class="section-header animate-on-scroll">
+        <p class="section-tag">02 — What We Do</p>
+        <h2>Services That <span class="gradient-text">Elevate</span></h2>
+        <p class="section-subtitle">From concept to launch, we provide end-to-end digital solutions tailored for impact.</p>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card animate-on-scroll" id="service-design">
+          <div class="service-number">01</div>
+          <div class="service-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="M2 2l7.586 7.586"/><circle cx="11" cy="11" r="2"/></svg>
+          </div>
+          <h3>UI/UX Design</h3>
+          <p>Beautiful, intuitive interfaces designed around your users. We create wireframes, prototypes, and pixel-perfect designs that convert.</p>
+          <a href="#contact" class="service-link">Learn More →</a>
+        </div>
+
+        <div class="service-card animate-on-scroll" id="service-dev">
+          <div class="service-number">02</div>
+          <div class="service-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+          </div>
+          <h3>Web Development</h3>
+          <p>Fast, scalable, and responsive websites built with modern frameworks. From SPAs to full-stack platforms — we build it all.</p>
+          <a href="#contact" class="service-link">Learn More →</a>
+        </div>
+
+        <div class="service-card animate-on-scroll" id="service-brand">
+          <div class="service-number">03</div>
+          <div class="service-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg>
+          </div>
+          <h3>Brand Identity</h3>
+          <p>Memorable logos, typography, color systems, and brand guidelines that tell your story and set you apart from competitors.</p>
+          <a href="#contact" class="service-link">Learn More →</a>
+        </div>
+
+        <div class="service-card animate-on-scroll" id="service-seo">
+          <div class="service-number">04</div>
+          <div class="service-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+          </div>
+          <h3>SEO &amp; Analytics</h3>
+          <p>Data-driven strategies that boost organic visibility and provide clear insights into your audience's behaviour and preferences.</p>
+          <a href="#contact" class="service-link">Learn More →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PORTFOLIO ============ -->
+  <section id="portfolio" class="section section-portfolio">
+    <div class="container">
+      <div class="section-header animate-on-scroll">
+        <p class="section-tag">03 — Our Work</p>
+        <h2>Featured <span class="gradient-text">Projects</span></h2>
+        <p class="section-subtitle">A curated selection of projects where strategy meets beautiful execution.</p>
+      </div>
+
+      <div class="portfolio-grid">
+        <div class="portfolio-card portfolio-card-lg animate-on-scroll" id="project-1">
+          <div class="portfolio-img" style="background: linear-gradient(135deg, #7c5cfc 0%, #ec4899 100%);"></div>
+          <div class="portfolio-overlay">
+            <span class="portfolio-cat">Web App</span>
+            <h3>FinTrack Dashboard</h3>
+            <p>Real-time financial analytics platform with interactive charts and AI-driven insights.</p>
+          </div>
+        </div>
+        <div class="portfolio-card animate-on-scroll" id="project-2">
+          <div class="portfolio-img" style="background: linear-gradient(135deg, #06b6d4 0%, #7c5cfc 100%);"></div>
+          <div class="portfolio-overlay">
+            <span class="portfolio-cat">Branding</span>
+            <h3>NovaBrew</h3>
+            <p>Complete brand identity for a specialty coffee roaster.</p>
+          </div>
+        </div>
+        <div class="portfolio-card animate-on-scroll" id="project-3">
+          <div class="portfolio-img" style="background: linear-gradient(135deg, #f59e0b 0%, #ec4899 100%);"></div>
+          <div class="portfolio-overlay">
+            <span class="portfolio-cat">E-Commerce</span>
+            <h3>Aethera Store</h3>
+            <p>Premium e-commerce platform for sustainable fashion.</p>
+          </div>
+        </div>
+        <div class="portfolio-card animate-on-scroll" id="project-4">
+          <div class="portfolio-img" style="background: linear-gradient(135deg, #10b981 0%, #06b6d4 100%);"></div>
+          <div class="portfolio-overlay">
+            <span class="portfolio-cat">Mobile App</span>
+            <h3>MediSync</h3>
+            <p>Health tracking app with wearable integration.</p>
+          </div>
+        </div>
+        <div class="portfolio-card portfolio-card-lg animate-on-scroll" id="project-5">
+          <div class="portfolio-img" style="background: linear-gradient(135deg, #a855f7 0%, #3b82f6 100%);"></div>
+          <div class="portfolio-overlay">
+            <span class="portfolio-cat">SaaS Platform</span>
+            <h3>CloudPulse</h3>
+            <p>Server-monitoring platform with automated alerting and predictive scaling.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TESTIMONIALS ============ -->
+  <section id="testimonials" class="section section-testimonials">
+    <div class="container">
+      <div class="section-header animate-on-scroll">
+        <p class="section-tag">04 — Testimonials</p>
+        <h2>What Clients <span class="gradient-text">Say</span></h2>
+        <p class="section-subtitle">Don't take our word for it — hear from the people we've worked with.</p>
+      </div>
+
+      <div class="testimonials-grid">
+        <div class="testimonial-card animate-on-scroll" id="testimonial-1">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"Lumina transformed our online presence completely. The design is modern, fast, and our conversion rate jumped 40% within the first month."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar" style="background: linear-gradient(135deg, #7c5cfc, #ec4899);">JD</div>
+            <div>
+              <strong>James Donovan</strong>
+              <span>CEO, FinTrack</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card animate-on-scroll" id="testimonial-2">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"Their attention to detail is unmatched. Every pixel, every interaction felt intentional. It was the smoothest agency collaboration we've ever had."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar" style="background: linear-gradient(135deg, #06b6d4, #7c5cfc);">SM</div>
+            <div>
+              <strong>Sarah Mitchell</strong>
+              <span>Founder, NovaBrew</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card animate-on-scroll" id="testimonial-3">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"They didn't just build us a website — they built us a brand. The strategy, identity, and execution were all world-class. Highly recommended."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar" style="background: linear-gradient(135deg, #10b981, #06b6d4);">AK</div>
+            <div>
+              <strong>Aanya Kapoor</strong>
+              <span>CMO, Aethera</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT / CTA ============ -->
+  <section id="contact" class="section section-contact">
+    <div class="container">
+      <div class="contact-wrapper">
+        <div class="contact-info animate-on-scroll">
+          <p class="section-tag">05 — Get in Touch</p>
+          <h2>Let's Start Your <span class="gradient-text">Project</span></h2>
+          <p class="section-desc">Have an idea? We'd love to hear about it. Fill out the form and we'll get back to you within 24 hours.</p>
+          <div class="contact-details">
+            <div class="contact-detail">
+              <span class="detail-icon">📧</span>
+              <div>
+                <strong>Email</strong>
+                <span>hello@lumina.agency</span>
+              </div>
+            </div>
+            <div class="contact-detail">
+              <span class="detail-icon">📍</span>
+              <div>
+                <strong>Location</strong>
+                <span>San Francisco, CA</span>
+              </div>
+            </div>
+            <div class="contact-detail">
+              <span class="detail-icon">📞</span>
+              <div>
+                <strong>Phone</strong>
+                <span>+1 (555) 234-5678</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form animate-on-scroll" id="contact-form">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" name="name" placeholder="John Doe" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="john@example.com" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="Project Enquiry" />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell us about your project…" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-submit" id="form-submit">
+            Send Message <span class="btn-arrow">→</span>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#hero" class="nav-logo">
+            <span class="logo-icon">◈</span>
+            <span class="logo-text">Lumina</span>
+          </a>
+          <p>We design and build premium digital experiences that help brands grow and connect with their audiences.</p>
+          <div class="footer-socials">
+            <a href="#" class="social-link" aria-label="Twitter">𝕏</a>
+            <a href="#" class="social-link" aria-label="LinkedIn">in</a>
+            <a href="#" class="social-link" aria-label="Dribbble">◉</a>
+            <a href="#" class="social-link" aria-label="GitHub">⌘</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#services">UI/UX Design</a></li>
+            <li><a href="#services">Web Development</a></li>
+            <li><a href="#services">Brand Identity</a></li>
+            <li><a href="#services">SEO &amp; Analytics</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">Cookie Policy</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Lumina Agency. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
